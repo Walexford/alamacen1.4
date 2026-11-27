@@ -1,0 +1,12 @@
+[
+    {
+        "fecha_hora": "2026-11-27 14:13:07",
+        "usuario": "admin",
+        "tipo": "NUEVO PRODUCTO",
+        "producto": "arroz",
+        "categoria": "abarrotes",
+        "cantidad_agregada": 250,
+        "unidad": "kg",
+        "caducidad_asignada": "2027-1-5"
+    }
+]
